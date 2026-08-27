@@ -1,0 +1,92 @@
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; margin: 0; }
+body {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar { width: 9px; height: 9px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 20px; }
+::-webkit-scrollbar-thumb:hover { background: var(--gold-dim); }
+
+/* ── Apollo Rigor — Light (padrão, referência da identidade da marca) ── */
+:root,
+[data-theme='light'] {
+  --bg:          #F4EFE3;
+  --bg-elevated: #FBF8F0;
+  --card:        #FFFFFF;
+  --sidebar:     #1B1712;
+  --sidebar-text:#EDE6D6;
+  --input-bg:    #FBF8F0;
+  --border:      #E4DAC0;
+  --border-soft: #ECE3CD;
+
+  --gold:        #A9803F;
+  --gold-dim:    #F0E3C6;
+  --gold-text:   #8A6A31;
+  --gold-strong: #7C5E28;
+
+  --text:        #211C14;
+  --text-sub:    #6E6656;
+  --text-muted:  #A79E89;
+
+  --shadow: 0 8px 28px rgba(33, 28, 20, 0.08);
+
+  --status-green-bg:  #E6F3E8; --status-green-fg:  #1E7A45; --status-green-border:  #1E7A4530;
+  --status-orange-bg: #FBEEDB; --status-orange-fg: #A8631A; --status-orange-border: #A8631A30;
+  --status-yellow-bg: #FBF2CE; --status-yellow-fg: #8E7008; --status-yellow-border: #8E700830;
+  --status-red-bg:    #FAE7E4; --status-red-fg:    #B93A2F; --status-red-border:    #B93A2F30;
+  --status-grey-bg:   #EEEAE0; --status-grey-fg:   #6E6656; --status-grey-border:   #6E665630;
+  --status-blue-bg:   #E4EDF6; --status-blue-fg:   #29588F; --status-blue-border:   #29588F30;
+}
+
+/* ── Apollo Rigor — Dark ── */
+[data-theme='dark'] {
+  --bg:          #14120F;
+  --bg-elevated: #1A1712;
+  --card:        #1D1A14;
+  --sidebar:     #100E0B;
+  --sidebar-text:#EDE6D6;
+  --input-bg:    #100E0B;
+  --border:      #302A1E;
+  --border-soft: #262114;
+
+  --gold:        #CBA35C;
+  --gold-dim:    #453A22;
+  --gold-text:   #E4C989;
+  --gold-strong: #E4C989;
+
+  --text:        #EEE7D6;
+  --text-sub:    #948C78;
+  --text-muted:  #4E4838;
+
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+
+  --status-green-bg:  #0E2117; --status-green-fg:  #57D98A; --status-green-border:  #57D98A2A;
+  --status-orange-bg: #24160A; --status-orange-fg: #F0A857; --status-orange-border: #F0A8572A;
+  --status-yellow-bg: #221E0A; --status-yellow-fg: #EAD25E; --status-yellow-border: #EAD25E2A;
+  --status-red-bg:    #2A0F0D; --status-red-fg:    #EF6B5F; --status-red-border:    #EF6B5F2A;
+  --status-grey-bg:   #1C1A22; --status-grey-fg:   #9A98A8; --status-grey-border:   #9A98A82A;
+  --status-blue-bg:   #0E1A26; --status-blue-fg:   #6FADEE; --status-blue-border:   #6FADEE2A;
+}
+
+:root {
+  --font-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+}
+
+@keyframes apollo-fade-in {
+  from { opacity: 0; transform: translateY(4px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes apollo-scale-in {
+  from { opacity: 0; transform: scale(0.97); }
+  to   { opacity: 1; transform: scale(1); }
+}
+.apollo-anim-in { animation: apollo-fade-in 0.28s ease both; }
+.apollo-scale-in { animation: apollo-scale-in 0.18s ease both; }
+
+@media (prefers-reduced-motion: reduce) {
+  .apollo-anim-in, .apollo-scale-in { animation: none; }
+}
